@@ -1,5 +1,3 @@
-# Re-wiz-launcher-touchwiz-reset-launcher-
-
 Rewiz launcher download 
 
 What is rewiz :
@@ -20,6 +18,16 @@ Just put the file into the app and you will have the launcher .
 
 
 
+LINKS:
+
+The file 
+
+https://drive.google.com/file/d/1RHaDwfiCefPfzz_hMMbonwIadWhFssiL/view?usp=drivesdk
 
 
 
+Total launcher :
+
+
+
+https://play.google.com/store/apps/details?id=com.ss.launcher2
